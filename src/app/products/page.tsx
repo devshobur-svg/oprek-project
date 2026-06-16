@@ -29,7 +29,7 @@ export default function ProductsShopPage() {
       }));
       
       // Filter di sisi klien berdasarkan flag showInShop agar query kebal dari error index Firestore
-      const visibleItems = items.filter(item => item.showInShop !== false);
+      const visibleItems = items.filter((item: any) => item.showInShop !== false);
       setProducts(visibleItems);
       setLoading(false);
     }, (error) => {
